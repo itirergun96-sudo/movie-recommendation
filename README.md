@@ -16,8 +16,4 @@ Film metadata bilgileri kullanılarak benzer filmler önerilmektedir.
 - Scikit-learn
 - Matplotlib
 
-## Nasıl Çalıştırılır
 
-```bash
-pip install -r requirements.txt
-python app.py
